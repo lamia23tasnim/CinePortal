@@ -1,9 +1,9 @@
-@'
-{
-    "require": {
-        "php": ">=8.2",
-        "ext-mysqli": "*",
-        "ext-pdo_mysql": "*"
-    }
-}
-'@ | Set-Content -Encoding ASCII .\composer.json
+Set-Content -Path .\composer.json -Encoding ASCII -Value @(
+'{'
+'    "require": {'
+'        "php": ">=8.2",'
+'        "ext-mysqli": "*",'
+'        "ext-pdo_mysql": "*"'
+'    }'
+'}'
+)
