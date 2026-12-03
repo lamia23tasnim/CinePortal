@@ -68,5 +68,4 @@ if (
     <?php endif; ?>
 
 </nav>
-</body>
-</html>
+
